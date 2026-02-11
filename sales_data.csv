@@ -1,0 +1,7 @@
+order_id,order_date,region,product,category,sales,quantity
+1001,2023-01-05,UK,Laptop,Electronics,1200,1
+1002,2023-01-07,UK,Headphones,Electronics,150,2
+1003,2023-02-10,Europe,Office Chair,Furniture,300,1
+1004,2023-02-15,UK,Desk,Furniture,450,1
+1005,2023-03-01,Europe,Monitor,Electronics,600,1
+1006,2023-03-10,UK,Laptop,Electronics,1200,1
