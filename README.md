@@ -17,21 +17,21 @@ This project analyzes Spotify streaming data using Power BI to uncover insights 
 - Average Track Duration
 - Tracks by Popularity Bucket
 
-![Overview](images/overview.png)
+![Overview](Images/Overview.png)
 
 2️⃣ Artist Insights
 - Top 10 Artists by Average Popularity
 - Energy vs Danceability Scatter Plot
 - Track-Level Popularity Table
 
-![Artist Insights](images/artist_insights.png)
+![Artist Insights](Images/artist_insight.png)
 
 3️⃣ Audio Features
 - Tempo Distribution
 - Average Energy by Artist
 - Average Danceability by Artist
 
-![Audio Features](images/audio_features.png)
+![Audio Features](Images/audio_features.png)
 
 🔍 Key Insights
 - Highly popular tracks tend to have higher energy and danceability
